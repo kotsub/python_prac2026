@@ -1,0 +1,14 @@
+wo = Vowel()
+print(wo.full)
+
+wo.full = True
+print(wo.full)
+
+wo.a = wo.e = wo.i = wo.o = wo.u = wo.y = 0
+print(wo.full)
+
+wo.full = False
+print(wo.full)
+
+del wo.a
+print(wo.full)

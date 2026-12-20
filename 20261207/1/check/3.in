@@ -1,0 +1,9 @@
+from prog import dump
+
+class C(metaclass=dump):
+    def combine(self, edt_1, edt_2, edt_3, edt_4):
+        return edt_1, edt_2, edt_3, edt_4
+
+edt_1 = C()
+print(edt_1.combine('hello', 3, 1.5, True))
+print(edt_1.combine(edt_1='world', edt_2=-2, edt_3=0.25, edt_4=False))

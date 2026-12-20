@@ -1,0 +1,9 @@
+a = DivStr()
+
+print(list(a // 2))
+print(repr(a % 2))
+
+b = DivStr("xy")
+
+print(list(b // 4))
+print(b % 4)

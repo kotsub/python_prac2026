@@ -1,0 +1,11 @@
+a = Triangle((0, 0), (4, 0), (0, 4))     # прямой угол в (0,0)
+b = Triangle((2, 0), (6, 0), (2, 4))     # перекрывается с a по полосе
+c = Triangle((0, 0), (4, 0), (2, -4))    # общее ребро (0,0)-(4,0) с a, по разные стороны
+d = Triangle((1, 0), (3, 0), (2, 2))     # внутри a, касается ребра a
+e = Triangle((0, 4), (4, 0), (0, 0))     # те же точки, другой порядок = тот же треугольник
+print(bool(a), bool(b), bool(c), bool(d), bool(e))
+print(abs(a), abs(b), abs(c), abs(d), abs(e))
+print(a < b, b < a, a < e, e < a)        # a и e равны по площади
+print(d in a, a in d, e in a, a in e)    # d внутри, a=e
+print(a & b, a & c, a & d, a & e)        # перекрытие, общее ребро, вложенность, равенство
+print(b in a, c in a, d & e)

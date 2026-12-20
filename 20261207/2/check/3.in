@@ -1,0 +1,20 @@
+store 2 a
+store 3 b
+ifeq a b wrong
+ifne a b ne
+wrong: out missing
+stop
+ne: ifgt b a gt
+out missing
+stop
+gt: ifge a a ge
+out missing
+stop
+ge: iflt a b lt
+out missing
+stop
+lt: ifle a a le
+out missing
+stop
+le: out a
+out b

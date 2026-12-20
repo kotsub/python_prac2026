@@ -1,0 +1,15 @@
+x = Omnibus()
+print(x.foo)    
+x.foo = 1
+x.foo = 2      
+x.foo = 3
+print(x.foo)    
+del x.foo
+print(x.foo)      
+del x.foo           
+print(x.foo)         
+y = Omnibus()
+y.bar = None          
+print(x.bar, y.bar)  
+del y.bar
+print(x.bar, y.bar) 

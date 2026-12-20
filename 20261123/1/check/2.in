@@ -1,0 +1,13 @@
+@objcount
+class C:
+    def __init__(self, x, dobavka=0):
+        self.x = x + dobavka
+
+a = C(10, dobavka=7)
+b = C(5)
+print(a.x, b.x)
+print(C.counter)
+del a
+print(C.counter)
+del b
+print(C.counter)

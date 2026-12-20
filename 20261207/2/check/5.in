@@ -1,0 +1,4 @@
+store 42 x
+out x
+stop
+ifne x x missing

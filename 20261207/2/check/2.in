@@ -1,0 +1,25 @@
+out unset
+store 7.5 a
+store 2 b
+add a b s
+out s
+sub a b d
+out d
+mul a b p
+out p
+div a b q
+out q
+store broken z
+out z
+div a z bad
+out bad
+store 1e1 ten
+out ten
+store 4 123
+add 123 b total
+out total
+ifgt a b done
+store -99 a
+done: out a
+stop
+out b

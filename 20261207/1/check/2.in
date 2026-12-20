@@ -1,0 +1,15 @@
+from prog import dump
+
+class C(metaclass=dump):
+    edt_2 = 11
+
+    def ping(self):
+        return 'ok'
+
+    def value(self):
+        return 2.5
+
+edt_1 = C()
+print(edt_1.ping())
+print(edt_1.value())
+print(C.edt_2)

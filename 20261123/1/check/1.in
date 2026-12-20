@@ -1,0 +1,10 @@
+@objcount
+class C:
+    pass
+
+a, b, c = C(), C(), C()
+print(C.counter)
+a = 100500
+print(C.counter)
+del b, c
+print(C.counter)

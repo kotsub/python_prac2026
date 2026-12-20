@@ -1,0 +1,24 @@
+wo = Vowel(a=5)
+print(wo.answer)
+
+try:
+    wo.answer = 0
+except AttributeError:
+    print("answer error")
+
+try:
+    print(wo.e)
+except AttributeError:
+    print("empty slot error")
+
+try:
+    print(wo.b)
+except AttributeError:
+    print("read error")
+
+try:
+    wo.b = 7
+except AttributeError:
+    print("write error")
+
+print(wo.answer)

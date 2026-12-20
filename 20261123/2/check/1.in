@@ -1,0 +1,8 @@
+class C:
+    num = Num()
+
+c, d = C(), C()
+print(c.num, d.num)
+c.num = 5
+d.num = 2.5
+print(c.num, d.num)

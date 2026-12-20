@@ -1,0 +1,23 @@
+not a command
+store 8 x?
+store 3 y!
+ifne x? x? end
+ifeq x? x? метка-комментарий
+out never
+метка-комментарий: this is not a command
+store 100 x? extra
+out x? extra
+add x? y!
+stop extra
+ifwhatever x? y! missing
+ifgt x? y! missing extra
+store wrong
+label_only:
+	store 1.25 temp
+out temp
+out x?
+iflt x? y! end
+out y!
+ifge x? y! end
+out never
+end:

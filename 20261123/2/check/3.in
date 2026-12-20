@@ -1,0 +1,12 @@
+class Strange(int):
+    def __len__(self):
+        return 100
+
+class C:
+    num = Num()
+
+c = C()
+c.num = Strange(7)
+print(c.num)
+c.num = "abc"
+print(c.num)

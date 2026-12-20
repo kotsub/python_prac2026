@@ -1,0 +1,10 @@
+class C:
+    x = Num()
+    y = Num()
+
+c = C()
+c.x = "abcdef"
+c.y = [10, 20, 30]
+print(c.x, c.y)
+c.x = []
+print(c.x, c.y)

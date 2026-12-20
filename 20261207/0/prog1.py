@@ -1,0 +1,1 @@
+C = type("C", (), {"var": 100500, "__init__": lambda self, edt_1: setattr(self, "var", edt_1)})

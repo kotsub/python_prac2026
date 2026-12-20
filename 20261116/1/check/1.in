@@ -1,0 +1,6 @@
+a = DivStr("abcdefghijk")
+parts = a // 3
+
+print(next(parts))
+print(list(parts))
+print(a % 3)

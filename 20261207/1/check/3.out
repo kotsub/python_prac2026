@@ -1,0 +1,4 @@
+combine: ('hello', 3, 1.5, True), {}
+('hello', 3, 1.5, True)
+combine: (), {'edt_1': 'world', 'edt_2': -2, 'edt_3': 0.25, 'edt_4': False}
+('world', -2, 0.25, False)

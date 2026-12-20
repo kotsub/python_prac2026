@@ -1,0 +1,12 @@
+objs = [Omnibus() for _ in range(4)]
+for k, o in enumerate(objs):
+    for name in ["p", "q", "r"][: k + 1]:
+        setattr(o, name, k)
+print(objs[0].p, objs[0].q, objs[0].r) 
+print(objs[3].p, objs[3].q, objs[3].r)  
+del objs[1].p, objs[2].q, objs[3].r
+print(objs[0].p, objs[0].q, objs[0].r)  
+del objs[0].p
+print(objs[0].p, objs[0].q, objs[0].r)  
+objs[1].p = 0                          
+print(objs[0].p)                    

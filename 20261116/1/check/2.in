@@ -1,0 +1,6 @@
+a = DivStr("ABCDEF")
+
+print(list(a // 3))
+print(repr(a % 3))
+print(list(a.lower()[1:5] // 2))
+print(list(a % 4 // 2))
